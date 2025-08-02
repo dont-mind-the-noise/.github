@@ -1,1 +1,3 @@
-# .github
+# *Don’t mind the noise; walk with your own silence* 
+## *Discover 15 lesser-known spiritual facts that will inspire you to embrace silence and rise above life’s noisy distractions. Your Journey to Inner Silence Starts Now Ready to trade the noise for your natural peace? Start small: Choose one practice from today's 15 truths and commit to it for 7 days. Notice how your relationship with silence—and yourself—begins to transform. Remember: You don't have to be loud to be heard. You don't have to be busy to be valuable. You don't have to explain yourself to exist authentically. Your silence is your sanctuary.* [More details…](https://spiritualkhazaana.com/web-stories/dont-mind-the-noise-walk-with-your-own-silence/)
+## #InnerPeace #SpiritualGrowth #Mindfulness #Silence #SelfLove #Motivation #Inspiration #SoulJourney #PersonalGrowth #MentalHealth #Wellness #Mindset #LifeLessons #personaldevelopment
